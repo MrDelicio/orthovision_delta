@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>OrthoVisionΔ Web</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app">
+    <section id="stage">
+      <video id="video" playsinline autoplay muted></video>
+      <canvas id="view" width="640" height="480"></canvas>
+
+      <div id="hud">
+        <div class="title">OrthoVisionΔ Web</div>
+        <div id="hud-lines"></div>
+      </div>
+    </section>
+
+    <section id="controls">
+      <button id="startBtn">Démarrer caméra</button>
+      <button id="modeBtn">Mode suivant</button>
+      <button id="resetBtn">Reset mémoire</button>
+      <button id="cameraBtn">Caméra avant/arrière</button>
+      <button id="audioBtn">AudioPulseΔ OFF</button>
+    </section>
+
+    <section id="notes">
+      <p>
+        Tout tourne localement dans ton navigateur. GitHub Pages sert seulement les fichiers.
+        La caméra et le micro demandent une permission.
+      </p>
+      <p>
+        Modes : IMAGE → IMAGE+TRACE → TRACE SEULE → ZONES DELTA → MEMBRANE FINE → SPECTRE DELTA → MULTI ECHELLE → AUDIOPULSE.
+      </p>
+      <p>
+        AudioPulseΔ utilise le micro comme couche de lecture sonore. Il n’émet pas de son.
+      </p>
+    </section>
+  </main>
+
+  <script src="orthovision.js"></script>
+</body>
+</html>
